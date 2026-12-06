@@ -1,2 +1,11 @@
 # wuxia-dragon-gate-video
-AI 生成的武侠短视频作品展示（AI-generated wuxia short video showcase）
+
+这是一条 AI 生成的武侠短视频（《新龙门客栈》风格大漠黄昏场景），10.8 秒竖屏成片。
+
+## 观看视频
+
+- [langge-wuxia-dragon-gate-v2-final.mp4](https://github.com/kghxz/wuxia-dragon-gate-video/blob/main/langge-wuxia-dragon-gate-v2-final.mp4)
+
+## 关于作者
+
+作者为平面视觉设计师，专注品牌 VI、海报、包装设计与 AI 视频创作。本仓库用于展示设计与 AI 视频作品。
