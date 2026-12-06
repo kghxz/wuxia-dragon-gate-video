@@ -4,7 +4,8 @@
 
 ## 观看视频
 
-- [▶ 点击播放（10.8 秒竖屏成片）](https://github.com/kghxz/wuxia-dragon-gate-video/raw/refs/heads/main/langge-wuxia-dragon-gate-v2-final.mp4)
+- [▶ 点击播放（在线播放页，10.8 秒竖屏成片）](https://kghxz.github.io/wuxia-dragon-gate-video/)
+- [下载视频](https://github.com/kghxz/wuxia-dragon-gate-video/raw/refs/heads/main/langge-wuxia-dragon-gate-v2-final.mp4)
 - [仓库内文件页](https://github.com/kghxz/wuxia-dragon-gate-video/blob/main/langge-wuxia-dragon-gate-v2-final.mp4)
 
 ## 关于作者
